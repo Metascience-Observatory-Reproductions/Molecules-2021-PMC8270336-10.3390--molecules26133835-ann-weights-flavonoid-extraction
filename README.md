@@ -12,6 +12,10 @@
 Jing Liu, Chaochan Li, Guijie Ding, Wenxuan Quan. "Artificial Intelligence Assisted Ultrasonic Extraction of Total Flavonoids from *Rosa sterilis*". *Molecules* 2021, 26(13), 3835.
 DOI: [10.3390/molecules26133835](https://doi.org/10.3390/molecules26133835) · Europe PMC: [PMC8270336](https://europepmc.org/article/PMC/PMC8270336)
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Table
 
 Table 4 gives, for a back-propagation neural network (BP-ANN) with 10 hidden neurons and four inputs (extraction time, ethanol concentration, material liquid ratio, extraction power), the input weights, input bias, layer weights and layer bias. The caption reads: "The weights and biases of BP-ANN in input-hidden layers (wi and bi) and hidden-output layers (wj and bj)."
@@ -161,7 +165,3 @@ cd rngdetect_replay_kit && python replay.py && octave --no-gui --quiet replay.m
 ```
 
 **Funding stated** (Funding). "This research was funded by Guizhou Science and Technology Program (QKHNY [2015]3022-1), Guizhou provincial characteristic key laboratory (QJHKY [2021]002)."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
